@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "repo-dreaming": {
+      "source": {
+        "source": "github",
+        "repo": "dsp-testing/SkillForge_test",
+        "ref": "a54f16a75d0b8426241fa05c01ed4e43cd43cc39"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "user-dreamer@usr-dreaming": true
+  }
+}
